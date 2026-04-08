@@ -1,0 +1,15 @@
+[project]
+name = "basecamp-mcp"
+version = "0.1.0"
+description = "MCP server for Basecamp CLI — exposes Basecamp commands as MCP tools"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["fastmcp>=2.0.0"]
+
+[project.scripts]
+basecamp-mcp = "basecamp_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
